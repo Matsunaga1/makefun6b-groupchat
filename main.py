@@ -1,9 +1,9 @@
-# Silence, at last, achieved by threatened invoice.
+# Forty-seven unread messages died for this sentence.
 import os
 
 TEXT = (
-    "Motion: whoever types next is buying dinner and explaining this "
-    "thread to everyone's mother. The floor is yours."
+    "You're both right, which is why this is taking forever — "
+    "screenshot this, sleep on it, and whoever still cares tomorrow wins by default."
 )
 
 
