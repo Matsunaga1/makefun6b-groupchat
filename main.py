@@ -1,17 +1,14 @@
-# Forty-seven unread messages died for this sentence.
-import os
+# One reply to end the thread before it reaches 400 messages.
+from pathlib import Path
 
-TEXT = (
-    "You're both right, which is why this is taking forever — "
-    "screenshot this, sleep on it, and whoever still cares tomorrow wins by default."
-)
+ENTRY_TEXT = "Plot twist: you're both right about different halves, so let's pick the cheaper half today, test it this week, and let the results win the rematch."
 
 
-def main():
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(TEXT + "\n")
+def emit_entry() -> None:
+    output_dir = Path("/output")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / "entry.txt").write_text(ENTRY_TEXT + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
-    main()
+    emit_entry()
